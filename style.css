@@ -444,3 +444,37 @@ h1, h2, h3 { color: var(--ink); font-weight: 600; margin: 0; }
   .pager-next { text-align: left; margin-left: 0; }
   .software { columns: 1; }
 }
+
+/* ---------- drawing groups ---------- */
+
+.fig-group { margin-bottom: 20px; }
+
+.group-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+  margin: 0 0 28px;
+}
+
+.fig-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 34px 26px;
+  margin-bottom: 46px;
+}
+
+.fig-grid figure { margin: 0; }
+
+.fig-link { display: block; }
+
+.figures .fig-grid img { border: 1px solid var(--line); }
+
+@media (max-width: 760px) {
+  .fig-grid { grid-template-columns: 1fr; gap: 30px; margin-bottom: 34px; }
+}
+
+.fig-group.is-wide .fig-grid { grid-template-columns: 1fr; }

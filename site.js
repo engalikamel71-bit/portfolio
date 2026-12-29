@@ -220,15 +220,36 @@
     }
 
     var figs = h("section", "figures wrap");
+    var groups = [];
     p.images.forEach(function (im) {
-      var fig = h("figure");
-      var img = h("img");
-      img.src = im.src;
-      img.alt = p.title + " \u2014 " + im.caption;
-      img.loading = "lazy";
-      fig.appendChild(img);
-      fig.appendChild(h("figcaption", null, im.caption));
-      figs.appendChild(fig);
+      var name = im.group || "";
+      var g = null;
+      groups.forEach(function (x) { if (x.name === name) g = x; });
+      if (!g) { g = { name: name, items: [] }; groups.push(g); }
+      g.items.push(im);
+    });
+    var showHeadings = groups.length > 1;
+    groups.forEach(function (g) {
+      var wide = g.items.length === 1 || g.name === "Elevations" || g.name === "Sections";
+      var box = h("div", wide ? "fig-group is-wide" : "fig-group");
+      if (showHeadings && g.name) box.appendChild(h("h2", "group-label", g.name));
+      var row = h("div", "fig-grid");
+      g.items.forEach(function (im) {
+        var fig = h("figure");
+        var link = a(im.src, "fig-link");
+        link.target = "_blank";
+        link.rel = "noopener";
+        var img = h("img");
+        img.src = im.src;
+        img.alt = p.title + " \u2014 " + im.caption;
+        img.loading = "lazy";
+        link.appendChild(img);
+        fig.appendChild(link);
+        fig.appendChild(h("figcaption", null, im.caption));
+        row.appendChild(fig);
+      });
+      box.appendChild(row);
+      figs.appendChild(box);
     });
     frag.appendChild(figs);
 
