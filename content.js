@@ -452,7 +452,7 @@ window.SITE = {
     {
       "slug": "al-masria-club",
       "title": "Al Masria Club",
-      "kicker": "Shop drawings",
+      "kicker": "Recreational",
       "description": "Shop drawings for the main and back gates of the Egyptian Telecom Club in Maadi, Cairo.",
       "place": "Maadi, Cairo",
       "location": "Maadi, Cairo, Egypt",
@@ -490,7 +490,7 @@ window.SITE = {
           "group": "Elevations"
         }
       ],
-      "group": "Infrastructure",
+      "group": "Public",
       "hero": "images/masria-main-gate-2.jpg",
       "heroPos": "34% 50%"
     },
@@ -526,7 +526,7 @@ window.SITE = {
     {
       "slug": "kaitech-villa",
       "title": "KAITECH Villa Project",
-      "kicker": "BIM diploma",
+      "kicker": "Residential",
       "description": "A villa documented end to end in Revit as the Architectural BIM Diploma deliverable at KAITECH, 2025.",
       "place": "KAITECH",
       "role": "Architectural BIM diploma deliverable",

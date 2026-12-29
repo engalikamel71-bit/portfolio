@@ -31,7 +31,7 @@
 
     var head = h("header", "site-head");
     var w = h("div", "wrap");
-    var mark = a("index.html", "wordmark", "ali kamel");
+    var mark = a("index.html", "wordmark", "Ali Kamel Rageb");
 
     var nav = h("nav", "nav-main");
     nav.appendChild(a("index.html#work", null, "Work"));
