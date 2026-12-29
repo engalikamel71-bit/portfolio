@@ -14,9 +14,10 @@
    the order they appear here. The groups used are Plans,
    Elevations, Sections, Details and Renders.
 
-   "cover" picks the image on the home page card. "place" is
-   the short line under the card, "location" is the full line
-   in the project table.
+   "cover" picks the image on the home page card and in the
+   hero. "group" is the section a project sits under on the
+   home page; "groupOrder" is the order of the section tabs.
+   "featured" lists the four projects in the hero, by slug.
 
    Fields left out on purpose (because the source material did
    not give them) are simply absent. Add one if you know it.
@@ -147,7 +148,10 @@ window.SITE = {
           "caption": "Chiller building: section A-A",
           "group": "Sections"
         }
-      ]
+      ],
+      "group": "Healthcare",
+      "hero": "images/hospital-elevations.jpg",
+      "heroPos": "35% 50%"
     },
     {
       "slug": "amon-motel",
@@ -231,7 +235,10 @@ window.SITE = {
           "caption": "Administrative building: sections",
           "group": "Sections"
         }
-      ]
+      ],
+      "group": "Hospitality",
+      "hero": "images/motel-render.jpg",
+      "heroPos": "26% 50%"
     },
     {
       "slug": "government-house",
@@ -274,7 +281,10 @@ window.SITE = {
           "caption": "Elevations three and four",
           "group": "Elevations"
         }
-      ]
+      ],
+      "group": "Public",
+      "hero": "images/government-house-ground-floor.jpg",
+      "heroPos": "42% 50%"
     },
     {
       "slug": "bank-misr",
@@ -304,7 +314,10 @@ window.SITE = {
           "caption": "Fourth floor plan",
           "group": "Plans"
         }
-      ]
+      ],
+      "group": "Commercial",
+      "hero": "images/bank-misr-third-floor.jpg",
+      "heroPos": "36% 50%"
     },
     {
       "slug": "jeddah-luggage-building",
@@ -356,7 +369,10 @@ window.SITE = {
           "caption": "First floor plan",
           "group": "Plans"
         }
-      ]
+      ],
+      "group": "Infrastructure",
+      "hero": "images/luggage-aerial.jpg",
+      "heroPos": "50% 50%"
     },
     {
       "slug": "parking-jeddah",
@@ -428,7 +444,10 @@ window.SITE = {
           "caption": "Kerb and sidewalk details",
           "group": "Details"
         }
-      ]
+      ],
+      "group": "Infrastructure",
+      "hero": "images/parking-general-layout.jpg",
+      "heroPos": "42% 50%"
     },
     {
       "slug": "al-masria-club",
@@ -470,7 +489,10 @@ window.SITE = {
           "caption": "Back gate: elevations",
           "group": "Elevations"
         }
-      ]
+      ],
+      "group": "Infrastructure",
+      "hero": "images/masria-main-gate-2.jpg",
+      "heroPos": "34% 50%"
     },
     {
       "slug": "badwin-house",
@@ -496,7 +518,10 @@ window.SITE = {
           "caption": "Gas station: ground floor plan",
           "group": "Plans"
         }
-      ]
+      ],
+      "group": "Infrastructure",
+      "hero": "images/badwin-station-plan.jpg",
+      "heroPos": "36% 50%"
     },
     {
       "slug": "kaitech-villa",
@@ -596,7 +621,10 @@ window.SITE = {
           "caption": "Cover sheet: exterior views",
           "group": "Renders"
         }
-      ]
+      ],
+      "group": "Residential",
+      "hero": "images/villa-render.jpg",
+      "heroPos": "36% 72%"
     },
     {
       "slug": "cultural-hub",
@@ -670,7 +698,10 @@ window.SITE = {
           "caption": "Interior view",
           "group": "Renders"
         }
-      ]
+      ],
+      "group": "Public",
+      "hero": "images/hub-render.jpg",
+      "heroPos": "50% 50%"
     },
     {
       "slug": "international-school",
@@ -740,7 +771,10 @@ window.SITE = {
           "caption": "Main entrance",
           "group": "Renders"
         }
-      ]
+      ],
+      "group": "Education",
+      "hero": "images/school-render.jpg",
+      "heroPos": "50% 50%"
     },
     {
       "slug": "bnp-paribas-bank",
@@ -924,7 +958,10 @@ window.SITE = {
           "caption": "Door schedule",
           "group": "Details"
         }
-      ]
+      ],
+      "group": "Commercial",
+      "hero": "images/bnp-render.jpg",
+      "heroPos": "50% 50%"
     },
     {
       "slug": "administrative-tower",
@@ -1025,7 +1062,26 @@ window.SITE = {
           "caption": "Drainage, typical floor",
           "group": "Details"
         }
-      ]
+      ],
+      "group": "Commercial",
+      "hero": "images/tower-elevation.jpg",
+      "heroPos": "36% 50%"
     }
-  ]
+  ],
+  "groupOrder": [
+    "Healthcare",
+    "Hospitality",
+    "Commercial",
+    "Residential",
+    "Education",
+    "Infrastructure",
+    "Public"
+  ],
+  "featured": [
+    "cultural-hub",
+    "international-school",
+    "jeddah-luggage-building",
+    "bnp-paribas-bank"
+  ],
+  "cv": "ali-kamel-cv.pdf"
 };
